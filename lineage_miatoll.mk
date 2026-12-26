@@ -31,12 +31,13 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="miatoll_global-user 12 SKQ1.211019.001 V14.0.3.0.SJZMIXM release-keys" \
     BuildFingerprint=Redmi/miatoll_global/miatoll:12/RKQ1.211019.001/V14.0.3.0.SJZMIXM:user/release-keys
 WITH_GMS := true
-WITH_GMS_COMMS_SUITE := false
-TARGET_USE_WALLPAPERS := false
+WITH_GMS_COMMS_SUITE := true
+TARGET_USE_WALLPAPERS := true
 
 WITH_PIXEL_LAUNCHER := false
 TARGET_USE_MAPS := true
 TARGET_USE_FILES := true
-TARGET_USE_GPHOTOS := false
+TARGET_USE_GPHOTOS := true
 USE_REALITY_ENGINE := true
 SURFACE_FLINGER_BOOST := true
+USE_ADVANCED_DISPLAY_COLOR := true
