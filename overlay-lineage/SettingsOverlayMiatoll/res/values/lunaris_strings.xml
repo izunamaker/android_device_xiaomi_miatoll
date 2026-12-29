@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="lunaris_device_message">Redmi Note 9S / 9 Pro (miatoll)</string>
+    <string name="lunaris_device_message">Poco M2 Pro/ Redmi note 9S/ 9 Pro/ 9 Pro Max/ 10 Lite (miatoll)</string>
     <string name="lunaris_processor_code_message">Snapdragon® 720G</string>
     <string name="lunaris_battery_type_message">5020 mAh</string>
     <string name="lunaris_screen_message">IPS LCD 60Hz</string>
