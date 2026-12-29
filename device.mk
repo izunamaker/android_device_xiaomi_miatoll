@@ -59,6 +59,8 @@ PRODUCT_COPY_FILES += \
     frameworks/av/services/audiopolicy/config/r_submix_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/r_submix_audio_policy_configuration.xml
 
 # Camera
+TARGET_BUILD_DEVICE_AS_WEBCAM := true
+
 PRODUCT_PACKAGES += \
          android.hardware.camera.provider-service.lineage
 
@@ -144,6 +146,10 @@ PRODUCT_PACKAGES += \
 
 $(call soong_config_set_bool,lineage_health,charging_control_supports_bypass,false)
 
+# Bypass Charging Quick Settings Tile
+PRODUCT_PACKAGES += \
+    BypassChargingTile
+
 # Lights
 PRODUCT_PACKAGES += \
     android.hardware.light-service.lineage
@@ -183,6 +189,7 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
     CarrierConfigResCommon \
     FrameworksMiatoll \
+    SM6250DeviceAsWebcam \
     SystemUIMiatoll \
     TelephonyResCommon \
     WifiOverlay
@@ -190,6 +197,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     ApertureMiatoll \
     LineageSDKMiatoll \
+    SM6250LineageSettingsOverlay \
     SettingsOverlayMiatoll
 
 # Partitions
@@ -287,6 +295,7 @@ PRODUCT_SOONG_NAMESPACES += \
     bootable/deprecated-ota \
     hardware/google/interfaces \
     hardware/google/pixel \
+    hardware/google/pixel/power-libperfmgr \
     hardware/lineage/interfaces/power-libperfmgr \
     hardware/qcom-caf/common/libqti-perfd-client \
     hardware/xiaomi
